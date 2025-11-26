@@ -1,0 +1,85 @@
+{
+    "actions": [],
+    "creation": "2025-08-14 16:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+     "break_type",
+     "break_name",
+     "column_break_1",
+     "start_time",
+     "end_time",
+     "duration_minutes",
+     "column_break_2",
+     "catering_provided",
+     "notes"
+    ],
+    "fields": [
+     {
+      "fieldname": "break_type",
+      "fieldtype": "Select",
+      "label": "Break Type",
+      "options": "Coffee Break\nLunch Break\nTea Break\nSnack Break\nCustom Break",
+      "reqd": 1,
+      "in_list_view": 1
+     },
+     {
+      "fieldname": "break_name",
+      "fieldtype": "Data",
+      "label": "Break Name",
+      "reqd": 1,
+      "in_list_view": 1
+     },
+     {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+     },
+     {
+      "fieldname": "start_time",
+      "fieldtype": "Time",
+      "label": "Start Time",
+      "reqd": 1,
+      "in_list_view": 1
+     },
+     {
+      "fieldname": "end_time",
+      "fieldtype": "Time",
+      "label": "End Time",
+      "reqd": 1,
+      "in_list_view": 1
+     },
+     {
+      "fieldname": "duration_minutes",
+      "fieldtype": "Int",
+      "label": "Duration (Minutes)",
+      "read_only": 1
+     },
+     {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break"
+     },
+     {
+      "fieldname": "catering_provided",
+      "fieldtype": "Check",
+      "label": "Catering Provided"
+     },
+     {
+      "fieldname": "notes",
+      "fieldtype": "Small Text",
+      "label": "Notes"
+     }
+    ],
+    "index_web_pages_for_search": 1,
+    "istable": 1,
+    "links": [],
+    "modified": "2025-08-14 16:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "HMS",
+    "name": "Meeting Room Break",
+    "owner": "Administrator",
+    "permissions": [],
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": [],
+    "track_changes": 1
+}

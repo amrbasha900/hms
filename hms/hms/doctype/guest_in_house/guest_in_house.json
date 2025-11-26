@@ -1,0 +1,260 @@
+{
+    "actions": [],
+    "allow_rename": 0,
+    "autoname": "format:GIH-{#######}",
+    "creation": "2025-07-09 12:30:21.916952",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+     "arrival_log",
+     "reservation",
+     "guest_name",
+     "status",
+     "column_break_btze",
+     "customer",
+     "phone",
+     "email",
+     "section_break_stay",
+     "check_in_time",
+     "expected_check_out_time",
+     "column_break_jkut",
+     "room_type",
+     "room",
+     "number_of_nights",
+     "section_break_payment",
+     "mode_of_payment",
+     "payment_status",
+     "column_break_zger",
+     "currency",
+     "room_rate",
+     "total_amount",
+     "section_break_requests",
+     "special_requests",
+     "section_break_notes",
+     "notes",
+     "amended_from"
+    ],
+    "fields": [
+     {
+      "fieldname": "arrival_log",
+      "fieldtype": "Link",
+      "label": "Arrival Log",
+      "options": "Arrival Logs",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "read_only": 1
+     },
+     {
+      "fetch_from": "arrival_log.reservation",
+      "fieldname": "reservation",
+      "fieldtype": "Link",
+      "label": "Room Reservation",
+      "options": "Room Reservation",
+      "read_only": 1
+     },
+     {
+      "fetch_from": "arrival_log.guest_name",
+      "fieldname": "guest_name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Guest Name",
+      "read_only": 1
+     },
+     {
+      "fieldname": "column_break_btze",
+      "fieldtype": "Column Break"
+     },
+     {
+      "fetch_from": "arrival_log.customer",
+      "fieldname": "customer",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Customer",
+      "options": "Customer",
+      "read_only": 1
+     },
+     {
+      "fetch_from": "arrival_log.phone",
+      "fieldname": "phone",
+      "fieldtype": "Data",
+      "label": "Phone",
+      "read_only": 1
+     },
+     {
+      "fetch_from": "arrival_log.email",
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "label": "Email",
+      "read_only": 1
+     },
+     {
+      "fieldname": "section_break_stay",
+      "fieldtype": "Section Break",
+      "label": "Stay Information"
+     },
+     {
+      "fetch_from": "arrival_log.check_in_time",
+      "fieldname": "check_in_time",
+      "fieldtype": "Datetime",
+      "label": "Check-In Time",
+      "read_only": 1
+     },
+     {
+      "fetch_from": "arrival_log.departure_date",
+      "fieldname": "expected_check_out_time",
+      "fieldtype": "Datetime",
+      "label": "Expected Check-Out Time",
+      "read_only": 1
+     },
+     {
+      "fieldname": "column_break_jkut",
+      "fieldtype": "Column Break"
+     },
+     {
+      "fetch_from": "arrival_log.room_type",
+      "fieldname": "room_type",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Room Type",
+      "options": "Room Type"
+     },
+     {
+      "fetch_from": "arrival_log.room",
+      "fieldname": "room",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Room",
+      "options": "Room"
+     },
+     {
+      "fetch_from": "arrival_log.number_of_nights",
+      "fieldname": "number_of_nights",
+      "fieldtype": "Int",
+      "in_list_view": 1,
+      "label": "Number of Nights",
+      "non_negative": 1,
+      "read_only": 1
+     },
+     {
+      "fieldname": "section_break_payment",
+      "fieldtype": "Section Break",
+      "label": "Payment Information"
+     },
+     {
+      "fetch_from": "arrival_log.mode_of_payment",
+      "fieldname": "mode_of_payment",
+      "fieldtype": "Link",
+      "label": "Mode of Payment",
+      "options": "Mode of Payment",
+      "read_only": 1
+     },
+     {
+      "fetch_from": "arrival_log.payment_status",
+      "fieldname": "payment_status",
+      "fieldtype": "Select",
+      "label": "Payment Status",
+      "options": "Unpaid\nPartially Paid\nPaid",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "read_only": 1
+     },
+     {
+      "fieldname": "column_break_zger",
+      "fieldtype": "Column Break"
+     },
+     {
+      "fetch_from": "arrival_log.currency",
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "label": "Currency",
+      "options": "Currency",
+      "read_only": 1
+     },
+     {
+      "fetch_from": "arrival_log.room_rate",
+      "fieldname": "room_rate",
+      "fieldtype": "Currency",
+      "label": "Room Rate",
+      "non_negative": 1,
+      "options": "currency",
+      "read_only": 1
+     },
+     {
+      "fetch_from": "arrival_log.total_amount",
+      "fieldname": "total_amount",
+      "fieldtype": "Currency",
+      "label": "Total Amount",
+      "non_negative": 1,
+      "read_only": 1
+     },
+     {
+      "fieldname": "section_break_requests",
+      "fieldtype": "Section Break",
+      "label": "Guest Requests"
+     },
+     {
+      "fetch_from": "arrival_log.special_requests",
+      "fieldname": "special_requests",
+      "fieldtype": "Small Text",
+      "label": "Special Requests",
+      "read_only": 1
+     },
+     {
+      "fieldname": "section_break_notes",
+      "fieldtype": "Section Break",
+      "label": "Additional Notes"
+     },
+     {
+      "fieldname": "notes",
+      "fieldtype": "Small Text",
+      "label": "Notes"
+     },
+     {
+      "default": "In-House",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "In-House\nCheck-Out",
+      "in_list_view": 1,
+      "in_standard_filter": 1
+     },
+     {
+      "fieldname": "amended_from",
+      "fieldtype": "Link",
+      "label": "Amended From",
+      "no_copy": 1,
+      "options": "Guest In House",
+      "print_hide": 1,
+      "read_only": 1
+     }
+    ],
+    "is_submittable": 0,
+    "links": [],
+    "modified": "2025-07-09 12:30:21.916952",
+    "modified_by": "Administrator",
+    "module": "HMS",
+    "name": "Guest In House",
+    "naming_rule": "Expression",
+    "owner": "Administrator",
+    "permissions": [
+     {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+     }
+    ],
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": []
+   }

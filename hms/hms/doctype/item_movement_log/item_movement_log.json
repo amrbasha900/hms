@@ -1,0 +1,156 @@
+
+{
+    "actions": [],
+    "allow_rename": 1,
+    "autoname": "naming_series:",
+    "creation": "2025-01-01 12:00:00.000000",
+    "doctype": "DocType",
+    "editable_grid": 1,
+    "engine": "InnoDB",
+    "field_order": [
+     "naming_series",
+     "movement_date",
+     "moved_by",
+     "column_break_4",
+     "total_moved_amount",
+     "move_reason",
+     "section_break_7",
+     "source_confirmation_no",
+     "source_bill",
+     "column_break_10",
+     "target_confirmation_no",
+     "target_bill",
+     "section_break_13",
+     "moved_items"
+    ],
+    "fields": [
+     {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Series",
+      "options": "IML-.YYYY.-",
+      "reqd": 1
+     },
+     {
+      "default": "Today",
+      "fieldname": "movement_date",
+      "fieldtype": "Date",
+      "label": "Movement Date",
+      "reqd": 1
+     },
+     {
+      "default": "user",
+      "fieldname": "moved_by",
+      "fieldtype": "Link",
+      "label": "Moved By",
+      "options": "User",
+      "reqd": 1
+     },
+     {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+     },
+     {
+      "fieldname": "total_moved_amount",
+      "fieldtype": "Currency",
+      "label": "Total Moved Amount",
+      "precision": "2"
+     },
+     {
+      "fieldname": "move_reason",
+      "fieldtype": "Small Text",
+      "label": "Move Reason"
+     },
+     {
+      "fieldname": "section_break_7",
+      "fieldtype": "Section Break",
+      "label": "Source Details"
+     },
+     {
+      "fieldname": "source_confirmation_no",
+      "fieldtype": "Link",
+      "label": "Source Confirmation No",
+      "options": "Room Reservation",
+      "reqd": 1
+     },
+     {
+      "fieldname": "source_bill",
+      "fieldtype": "Link",
+      "label": "Source Bill",
+      "options": "Guest Bill",
+      "reqd": 1
+     },
+     {
+      "fieldname": "column_break_10",
+      "fieldtype": "Column Break"
+     },
+     {
+      "fieldname": "target_confirmation_no",
+      "fieldtype": "Link",
+      "label": "Target Confirmation No",
+      "options": "Room Reservation",
+      "reqd": 1
+     },
+     {
+      "fieldname": "target_bill",
+      "fieldtype": "Link",
+      "label": "Target Bill",
+      "options": "Guest Bill",
+      "reqd": 1
+     },
+     {
+      "fieldname": "section_break_13",
+      "fieldtype": "Section Break",
+      "label": "Moved Items Details"
+     },
+     {
+      "fieldname": "moved_items",
+      "fieldtype": "Table",
+      "label": "Moved Items",
+      "options": "Item Movement Detail"
+     }
+    ],
+    "index_web_pages_for_search": 1,
+    "links": [],
+    "modified": "2025-01-01 12:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "HMS",
+    "name": "Item Movement Log",
+    "naming_rule": "By \"Naming Series\" field",
+    "owner": "Administrator",
+    "permissions": [
+     {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Hotel Manager",
+      "share": 1,
+      "write": 1
+     },
+     {
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Accounts Manager",
+      "share": 1,
+      "write": 1
+     },
+     {
+      "read": 1,
+      "report": 1,
+      "role": "Front Desk User"
+     }
+    ],
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": [],
+    "title_field": "source_confirmation_no"
+   }

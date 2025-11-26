@@ -1,0 +1,158 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"MIfFWafZQf\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Hotel Management System</b></span>\",\"col\":12}},{\"id\":\"W3hb-zhayL\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Create Reservation\",\"col\":3}},{\"id\":\"x-D1sPZXAL\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Guest Bill\",\"col\":3}},{\"id\":\"rtaXdzhgmu\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Group Reservation\",\"col\":3}},{\"id\":\"CvdkGdnUan\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Item Movement Log\",\"col\":3}},{\"id\":\"DoXzM1etm1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Show Room Reservation\",\"col\":3}},{\"id\":\"ThpioS6Pst\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Meeting Room Reservation\",\"col\":3}},{\"id\":\"1_CpWxWLJ9\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Master Data</b></span>\",\"col\":12}},{\"id\":\"LCEmcXw8IL\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hotels\",\"col\":3}},{\"id\":\"nrNncxOvF5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Add Room\",\"col\":3}},{\"id\":\"iKPO9W4lBn\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Room Type\",\"col\":3}},{\"id\":\"bMMmeJs10D\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reports</b></span>\",\"col\":12}},{\"id\":\"Cje_nVrUq8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Arrival Logs\",\"col\":3}},{\"id\":\"PPVAhs-AGF\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Guest In House\",\"col\":3}},{\"id\":\"sVFaeBuA4n\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\" Housekeeping Map\",\"col\":3}},{\"id\":\"VbtAB8JieY\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Traces\",\"col\":3}},{\"id\":\"k7hI_aXBo1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Meeting Room\",\"col\":3}}]",
+ "creation": "2025-08-06 08:23:17.464674",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "organization",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "HMS",
+ "links": [],
+ "modified": "2025-08-23 13:27:30.253392",
+ "modified_by": "Administrator",
+ "module": "HMS",
+ "name": "HMS",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Administrator"
+  },
+  {
+   "role": "Hotel Manager"
+  },
+  {
+   "role": "Hotel User"
+  },
+  {
+   "role": "Hotel Reservation User"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 43.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Create Reservation",
+   "link_to": "Room Reservation",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Show Room Reservation",
+   "link_to": "Room Reservation",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Group Reservation",
+   "link_to": "Group Reservation",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Meeting Room Reservation",
+   "link_to": "Meeting Room Reservation",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Guest Bill",
+   "link_to": "Guest Bill",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Meeting Room",
+   "link_to": "Meeting Room",
+   "report_ref_doctype": "Meeting Room Reservation",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Arrival Logs",
+   "link_to": "Arrival Logs",
+   "report_ref_doctype": "Room Reservation",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Add Room",
+   "link_to": "Room",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Hotels",
+   "link_to": "Hotel",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "label": "Room Type",
+   "link_to": "Room Type",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Guest In House",
+   "link_to": "Guest In House",
+   "report_ref_doctype": "Room Reservation",
+   "type": "Report"
+  },
+  {
+   "color": "Yellow",
+   "doc_view": "List",
+   "label": "Item Movement Log",
+   "link_to": "Item Movement Log",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": " Housekeeping Map",
+   "link_to": "Housekeeping Map",
+   "report_ref_doctype": "Room Reservation",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Traces",
+   "link_to": "Traces",
+   "report_ref_doctype": "Room Reservation",
+   "type": "Report"
+  }
+ ],
+ "title": "HMS"
+}

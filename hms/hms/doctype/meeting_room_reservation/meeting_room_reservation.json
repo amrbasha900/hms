@@ -1,0 +1,421 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:MRR-{#######}",
+ "creation": "2025-08-14 16:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "status",
+  "booking_reference",
+  "organizer_name",
+  "customer",
+  "phone",
+  "email",
+  "column_break_basic",
+  "booking_date",
+  "meeting_title",
+  "meeting_type",
+  "priority",
+  "section_break_meeting_details",
+  "meeting_room",
+  "room_type",
+  "number_of_persons",
+  "column_break_timing",
+  "start_datetime",
+  "end_datetime",
+  "duration_hours",
+  "section_break_requirements",
+  "special_requirements",
+  "equipment_needed",
+  "catering_requirements",
+  "column_break_requirements",
+  "setup_type",
+  "technical_support_needed",
+  "security_level",
+  "section_break_pricing",
+  "hourly_rate",
+  "base_amount",
+  "additional_charges",
+  "column_break_pricing",
+  "discount_percent",
+  "discount_amount",
+  "total_amount",
+  "section_break_billing",
+  "charges_table",
+  "section_break_payments",
+  "payments_table",
+  "section_break_financial_summary",
+  "total_charges",
+  "total_payments",
+  "column_break_balance",
+  "balance_amount",
+  "payment_status",
+  "section_break_breaks",
+  "breaks_table",
+  "section_break_notes",
+  "internal_notes",
+  "customer_notes",
+  "cancellation_reason",
+  "section_break_system",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nConfirmed\nIn Progress\nCompleted\nCancelled\nNo Show",
+   "reqd": 1
+  },
+  {
+   "description": "External booking reference if any",
+   "fieldname": "booking_reference",
+   "fieldtype": "Data",
+   "label": "Booking Reference"
+  },
+  {
+   "fieldname": "organizer_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Organizer Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "column_break_basic",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "booking_date",
+   "fieldtype": "Date",
+   "label": "Booking Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "meeting_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Meeting Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "meeting_type",
+   "fieldtype": "Select",
+   "label": "Meeting Type",
+   "options": "\nBoard Meeting\nClient Meeting\nTeam Meeting\nTraining\nPresentation\nConference\nWorkshop\nInterview\nOther"
+  },
+  {
+   "default": "Medium",
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": "Low\nMedium\nHigh\nUrgent"
+  },
+  {
+   "fieldname": "section_break_meeting_details",
+   "fieldtype": "Section Break",
+   "label": "Meeting Details"
+  },
+  {
+   "fieldname": "meeting_room",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Meeting Room",
+   "options": "Room",
+   "reqd": 1
+  },
+  {
+   "fieldname": "room_type",
+   "fieldtype": "Link",
+   "label": "Room Type",
+   "options": "Room Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "number_of_persons",
+   "fieldtype": "Int",
+   "label": "Number of Persons",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_timing",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "start_datetime",
+   "fieldtype": "Datetime",
+   "label": "Start Date & Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_datetime",
+   "fieldtype": "Datetime",
+   "label": "End Date & Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "duration_hours",
+   "fieldtype": "Float",
+   "label": "Duration (Hours)",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_requirements",
+   "fieldtype": "Section Break",
+   "label": "Requirements & Setup"
+  },
+  {
+   "fieldname": "special_requirements",
+   "fieldtype": "Small Text",
+   "label": "Special Requirements"
+  },
+  {
+   "description": "Projector, Microphone, Laptop, etc.",
+   "fieldname": "equipment_needed",
+   "fieldtype": "Small Text",
+   "label": "Equipment Needed"
+  },
+  {
+   "description": "Coffee, Lunch, Snacks, etc.",
+   "fieldname": "catering_requirements",
+   "fieldtype": "Small Text",
+   "label": "Catering Requirements"
+  },
+  {
+   "fieldname": "column_break_requirements",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "setup_type",
+   "fieldtype": "Select",
+   "label": "Setup Type",
+   "options": "\nTheater\nClassroom\nU-Shape\nBoardroom\nBanquet\nCocktail\nCustom"
+  },
+  {
+   "default": "0",
+   "fieldname": "technical_support_needed",
+   "fieldtype": "Check",
+   "label": "Technical Support Needed"
+  },
+  {
+   "default": "Standard",
+   "fieldname": "security_level",
+   "fieldtype": "Select",
+   "label": "Security Level",
+   "options": "Standard\nHigh\nConfidential"
+  },
+  {
+   "fieldname": "section_break_pricing",
+   "fieldtype": "Section Break",
+   "label": "Pricing"
+  },
+  {
+   "description": "Rate will be fetched from room, but can be edited if needed",
+   "fieldname": "hourly_rate",
+   "fieldtype": "Currency",
+   "label": "Hourly Rate"
+  },
+  {
+   "fieldname": "base_amount",
+   "fieldtype": "Currency",
+   "label": "Base Amount",
+   "read_only": 1
+  },
+  {
+   "description": "Equipment, Catering, etc.",
+   "fieldname": "additional_charges",
+   "fieldtype": "Currency",
+   "label": "Additional Charges"
+  },
+  {
+   "fieldname": "column_break_pricing",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discount_percent",
+   "fieldtype": "Percent",
+   "label": "Discount %"
+  },
+  {
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "label": "Discount Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_billing",
+   "fieldtype": "Section Break",
+   "label": "Charges"
+  },
+  {
+   "fieldname": "charges_table",
+   "fieldtype": "Table",
+   "label": "Charges",
+   "options": "Meeting Room Charge"
+  },
+  {
+   "fieldname": "section_break_payments",
+   "fieldtype": "Section Break",
+   "label": "Payments"
+  },
+  {
+   "fieldname": "payments_table",
+   "fieldtype": "Table",
+   "label": "Payments",
+   "options": "Meeting Room Payment"
+  },
+  {
+   "fieldname": "section_break_financial_summary",
+   "fieldtype": "Section Break",
+   "label": "Financial Summary"
+  },
+  {
+   "fieldname": "total_charges",
+   "fieldtype": "Currency",
+   "label": "Total Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_payments",
+   "fieldtype": "Currency",
+   "label": "Total Payments",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_balance",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "balance_amount",
+   "fieldtype": "Currency",
+   "label": "Balance Amount",
+   "read_only": 1
+  },
+  {
+   "default": "Pending",
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "Pending\nPartial\nPaid\nOverpaid\nRefund Due",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_breaks",
+   "fieldtype": "Section Break",
+   "label": "Breaks & Schedule"
+  },
+  {
+   "fieldname": "breaks_table",
+   "fieldtype": "Table",
+   "label": "Breaks",
+   "options": "Meeting Room Break"
+  },
+  {
+   "fieldname": "section_break_notes",
+   "fieldtype": "Section Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text",
+   "label": "Internal Notes"
+  },
+  {
+   "fieldname": "customer_notes",
+   "fieldtype": "Text",
+   "label": "Customer Notes"
+  },
+  {
+   "depends_on": "eval:doc.status=='Cancelled'",
+   "fieldname": "cancellation_reason",
+   "fieldtype": "Small Text",
+   "label": "Cancellation Reason"
+  },
+  {
+   "fieldname": "section_break_system",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Meeting Room Reservation",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_calendar_and_gantt": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-23 13:33:27.537548",
+ "modified_by": "Administrator",
+ "module": "HMS",
+ "name": "Meeting Room Reservation",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Front Desk User",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "meeting_title",
+ "track_changes": 1,
+ "track_seen": 1
+}

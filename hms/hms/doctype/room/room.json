@@ -1,0 +1,186 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{room_code}-{hotel_code}",
+ "creation": "2025-07-09 01:18:58.095885",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "room_name",
+  "room_code",
+  "default_rate",
+  "fixed_charge",
+  "notes",
+  "column_break_fiyh",
+  "hotel",
+  "hotel_code",
+  "currency",
+  "with_private_bathroom",
+  "guest_number",
+  "bed_number",
+  "section_break_kjtk",
+  "room_type",
+  "column_break_koyx",
+  "is_meeting_room",
+  "capacity",
+  "rate",
+  "room_status_tab",
+  "room_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "room_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Room Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "room_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Room Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_fiyh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hotel",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Hotel",
+   "options": "Hotel",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "hotel.hotel_code",
+   "fieldname": "hotel_code",
+   "fieldtype": "Data",
+   "label": "Hotel code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_kjtk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "room_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Room Type",
+   "options": "Room Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_koyx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fetch_from": "room_type.is_meeting_room",
+   "fieldname": "is_meeting_room",
+   "fieldtype": "Check",
+   "label": " Is Meeting Room",
+   "read_only": 1
+  },
+  {
+   "fieldname": "default_rate",
+   "fieldtype": "Currency",
+   "label": "Default Rate",
+   "options": "currency"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "default": "0",
+   "fieldname": "fixed_charge",
+   "fieldtype": "Check",
+   "label": "Fixed Charge"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "room_status_tab",
+   "fieldtype": "Tab Break",
+   "label": "Room Status"
+  },
+  {
+   "fieldname": "room_status",
+   "fieldtype": "Table",
+   "label": "Room Status",
+   "options": "Room Status"
+  },
+  {
+   "default": "0",
+   "fieldname": "with_private_bathroom",
+   "fieldtype": "Check",
+   "label": "With Private Bathroom",
+   "options": "1"
+  },
+  {
+   "fieldname": "guest_number",
+   "fieldtype": "Int",
+   "label": "Guest Number"
+  },
+  {
+   "fieldname": "bed_number",
+   "fieldtype": "Int",
+   "label": "Bed Number"
+  },
+  {
+   "depends_on": "eval:doc.is_meeting_room",
+   "fieldname": "capacity",
+   "fieldtype": "Int",
+   "label": "Capacity",
+   "mandatory_depends_on": "eval:doc.is_meeting_room"
+  },
+  {
+   "depends_on": "eval:doc.is_meeting_room",
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "label": "Rate",
+   "mandatory_depends_on": "eval:doc.is_meeting_room"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-14 10:59:08.790974",
+ "modified_by": "Administrator",
+ "module": "HMS",
+ "name": "Room",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

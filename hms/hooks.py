@@ -24,6 +24,34 @@ app_license = "mit"
 # Includes in <head>
 # ------------------
 
+doc_events = {
+    "Guest Bill": {
+        "on_submit": "hms.hms.doctype.guest_bill.guest_bill.on_guest_bill_submit",
+        "on_cancel": "hms.hms.doctype.guest_bill.guest_bill.on_guest_bill_cancel", 
+        "after_insert": "hms.hms.doctype.guest_bill.guest_bill.on_guest_bill_save",
+        "on_update_after_submit": "hms.hms.doctype.guest_bill.guest_bill.on_guest_bill_save",
+        "before_save": "hms.hms.doctype.guest_bill.guest_bill.on_guest_bill_before_save"
+    },
+    "Guest Bill Items": {
+        "after_insert": "hms.hms.doctype.guest_bill.guest_bill.on_bill_item_change",
+        "on_update": "hms.hms.doctype.guest_bill.guest_bill.on_bill_item_change",
+        "on_trash": "hms.hms.doctype.guest_bill.guest_bill.on_bill_item_change"
+    },
+    "Guest Bill Payments": {
+        "after_insert": "hms.hms.doctype.guest_bill.guest_bill.on_bill_payment_change",
+        "on_update": "hms.hms.doctype.guest_bill.guest_bill.on_bill_payment_change",
+        "on_trash": "hms.hms.doctype.guest_bill.guest_bill.on_bill_payment_change"
+    },
+    "Room Reservation": {
+        "before_cancel": [
+            "hms.utils.room_reservation_utils.on_trash_room_reservation"
+        ],
+        "on_trash": [
+            "hms.utils.room_reservation_utils.on_trash_room_reservation"
+        ]
+    }
+}
+
 # include js, css files in header of desk.html
 # app_include_css = "/assets/hms/css/hms.css"
 # app_include_js = "/assets/hms/js/hms.js"

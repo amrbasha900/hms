@@ -1,0 +1,328 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{#######}",
+ "creation": "2025-07-09 01:30:21.916952",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "status",
+  "customer",
+  "guest_name",
+  "date_of_birth",
+  "arrival_date",
+  "departure_date",
+  "number_of_adults",
+  "number_of_kids",
+  "nationality",
+  "column_break_btze",
+  "booking_source",
+  "phone",
+  "email",
+  "special_requests",
+  "cancel_reason",
+  "section_break_zhty",
+  "number_of_nights",
+  "room_type",
+  "room",
+  "source_reference",
+  "mode_of_payment",
+  "column_break_zger",
+  "fixed_charge",
+  "fixed_charge_amount",
+  "currency",
+  "room_rate",
+  "total_amount",
+  "section_break_vzbb",
+  "debit",
+  "column_break_jjsl",
+  "credit",
+  "column_break_zhsu",
+  "balance",
+  "section_break_7slc",
+  "amended_from",
+  "traces_tab",
+  "traces"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_7slc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Room Reservation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fetch_from": "customer.customer_name",
+   "fetch_if_empty": 1,
+   "fieldname": "guest_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Guest Name"
+  },
+  {
+   "fieldname": "column_break_btze",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "arrival_date",
+   "fieldtype": "Datetime",
+   "label": "Arrival Date "
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "departure_date",
+   "fieldtype": "Datetime",
+   "label": "Departure Date"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "number_of_nights",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Number of Nights",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "booking_source",
+   "fieldtype": "Select",
+   "label": "Booking Source",
+   "options": "\nWalk-in\nWebsite\nPhone\nEmail",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fetch_from": "room.room_type",
+   "fetch_if_empty": 1,
+   "fieldname": "room_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Room Type",
+   "options": "Room Type",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "room",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Room",
+   "options": "Room",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_zhty",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_zger",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fetch_from": "room.default_rate",
+   "fetch_if_empty": 1,
+   "fieldname": "room_rate",
+   "fieldtype": "Currency",
+   "label": "Room Rate",
+   "non_negative": 1,
+   "options": "currency",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "room.currency",
+   "fetch_if_empty": 1,
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "non_negative": 1,
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "special_requests",
+   "fieldtype": "Small Text",
+   "label": "Special Requests"
+  },
+  {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Link",
+   "label": "Mode of Payment",
+   "options": "Mode of Payment",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nCheck-In\nCheck-Out\nCancelled"
+  },
+  {
+   "fieldname": "source_reference",
+   "fieldtype": "Link",
+   "label": "Source Reference",
+   "options": "Group Reservation"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "1",
+   "fieldname": "number_of_adults",
+   "fieldtype": "Int",
+   "label": "Number of Adults",
+   "non_negative": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "number_of_kids",
+   "fieldtype": "Int",
+   "label": "Number of kids"
+  },
+  {
+   "default": "0",
+   "fieldname": "fixed_charge",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Fixed Charge"
+  },
+  {
+   "depends_on": "eval:doc.fixed_charge",
+   "fieldname": "fixed_charge_amount",
+   "fieldtype": "Float",
+   "label": "Fixed Charge Amount"
+  },
+  {
+   "fieldname": "traces_tab",
+   "fieldtype": "Tab Break",
+   "label": "Traces"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "traces",
+   "fieldtype": "Table",
+   "label": "Traces",
+   "options": "Room Reservation Traces"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "cancel_reason",
+   "fieldtype": "Small Text",
+   "label": "Cancel Reason"
+  },
+  {
+   "fieldname": "section_break_vzbb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "debit",
+   "fieldtype": "Float",
+   "label": "Debit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jjsl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "credit",
+   "fieldtype": "Float",
+   "label": "Credit",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zhsu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "balance",
+   "fieldtype": "Float",
+   "label": "Balance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "nationality",
+   "fieldtype": "Data",
+   "label": "Nationality"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-23 12:52:57.457833",
+ "modified_by": "Administrator",
+ "module": "HMS",
+ "name": "Room Reservation",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1
+}

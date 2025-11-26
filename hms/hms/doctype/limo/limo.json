@@ -1,0 +1,180 @@
+{
+    "actions": [],
+    "allow_rename": 1,
+    "autoname": "field:license_plate",
+    "creation": "2025-01-01 00:00:00.000000",
+    "doctype": "DocType",
+    "editable_grid": 1,
+    "engine": "InnoDB",
+    "field_order": [
+        "car_details_section",
+        "license_plate",
+        "make",
+        "model",
+        "year",
+        "color",
+        "column_break_1",
+        "seating_capacity",
+        "fuel_type",
+        "transmission",
+        "status",
+        "specifications_section",
+        "features",
+        "notes",
+        "maintenance_section",
+        "last_service_date",
+        "next_service_date",
+        "mileage",
+        "column_break_2",
+        "insurance_expiry",
+        "registration_expiry",
+        "is_available"
+    ],
+    "fields": [
+        {
+            "fieldname": "car_details_section",
+            "fieldtype": "Section Break",
+            "label": "Car Details"
+        },
+        {
+            "fieldname": "license_plate",
+            "fieldtype": "Data",
+            "label": "License Plate",
+            "reqd": 1,
+            "unique": 1
+        },
+        {
+            "fieldname": "make",
+            "fieldtype": "Data",
+            "label": "Make",
+            "reqd": 1
+        },
+        {
+            "fieldname": "model",
+            "fieldtype": "Data",
+            "label": "Model",
+            "reqd": 1
+        },
+        {
+            "fieldname": "year",
+            "fieldtype": "Int",
+            "label": "Year"
+        },
+        {
+            "fieldname": "color",
+            "fieldtype": "Data",
+            "label": "Color"
+        },
+        {
+            "fieldname": "column_break_1",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "seating_capacity",
+            "fieldtype": "Int",
+            "label": "Seating Capacity"
+        },
+        {
+            "fieldname": "fuel_type",
+            "fieldtype": "Select",
+            "label": "Fuel Type",
+            "options": "Petrol\nDiesel\nElectric\nHybrid"
+        },
+        {
+            "fieldname": "transmission",
+            "fieldtype": "Select",
+            "label": "Transmission",
+            "options": "Manual\nAutomatic"
+        },
+        {
+            "default": "Available",
+            "fieldname": "status",
+            "fieldtype": "Select",
+            "label": "Status",
+            "options": "Available\nIn Use\nMaintenance\nOut of Service"
+        },
+        {
+            "fieldname": "specifications_section",
+            "fieldtype": "Section Break",
+            "label": "Specifications"
+        },
+        {
+            "fieldname": "features",
+            "fieldtype": "Text Editor",
+            "label": "Features & Amenities"
+        },
+        {
+            "fieldname": "notes",
+            "fieldtype": "Text",
+            "label": "Notes"
+        },
+        {
+            "fieldname": "maintenance_section",
+            "fieldtype": "Section Break",
+            "label": "Maintenance & Documents"
+        },
+        {
+            "fieldname": "last_service_date",
+            "fieldtype": "Date",
+            "label": "Last Service Date"
+        },
+        {
+            "fieldname": "next_service_date",
+            "fieldtype": "Date",
+            "label": "Next Service Date"
+        },
+        {
+            "fieldname": "mileage",
+            "fieldtype": "Float",
+            "label": "Current Mileage (KM)",
+            "precision": "2"
+        },
+        {
+            "fieldname": "column_break_2",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "insurance_expiry",
+            "fieldtype": "Date",
+            "label": "Insurance Expiry"
+        },
+        {
+            "fieldname": "registration_expiry",
+            "fieldtype": "Date",
+            "label": "Registration Expiry"
+        },
+        {
+            "default": 1,
+            "fieldname": "is_available",
+            "fieldtype": "Check",
+            "label": "Available for Booking"
+        }
+    ],
+    "modified": "2025-01-01 00:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "HMS",
+    "name": "Limo",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        },
+        {
+            "read": 1,
+            "role": "Employee"
+        }
+    ],
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "title_field": "license_plate",
+    "track_changes": 1
+}

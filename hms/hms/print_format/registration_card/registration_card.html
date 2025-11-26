@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>SEKEM Guest House Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        .registration-form {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .logo {
+            text-align:left;
+            margin: 0 auto 20px;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .logo::before {
+            color: white;
+            font-size: 36px;
+            font-weight: bold;
+            font-style: italic;
+        }
+        
+        .company-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #666;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+        
+        .form-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .form-subtitle {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .form-note {
+            font-size: 12px;
+            color: #888;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        
+        .form-field {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .field-label {
+            font-weight: bold;
+            color: #333;
+            min-width: 140px;
+            margin-right: 10px;
+        }
+        
+        .field-line {
+            flex: 1;
+            border-bottom: 1px dotted #666;
+            height: 20px;
+            min-height: 1px;
+        }
+        
+        .payment-section {
+            margin: 30px 0;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .payment-option {
+            display: flex;
+            align-items: center;
+            margin-right: 20px;
+        }
+        
+        .payment-option input[type="checkbox"] {
+            margin-right: 5px;
+        }
+        
+        .info-section {
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .acknowledgment {
+            margin: 8px 0;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .policy-text {
+            margin: 5px 0;
+            line-height: 1.4;
+            font-size: 14px;
+            color: #555;
+        }
+        
+        .arabic-text {
+            direction: rtl;
+            text-align: right;
+            margin: 10px 0;
+            line-height: 1.6;
+            font-size: 14px;
+            color: #555;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+        
+        .signature-section {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+        }
+        
+        .signature-field {
+            display: flex;
+            flex-direction: column;
+            min-width: 200px;
+        }
+        
+        .signature-line {
+            border-bottom: 1px solid #666;
+            height: 40px;
+            margin-bottom: 5px;
+        }
+        
+        .signature-label {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .registration-form {
+                box-shadow: none;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="registration-form">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="logo" >
+                <img src="/files/Ecovillage-Logo.png" alt="Eco Village" height="100.0" style="height: 100.0px;">            </div>
+            <div class="form-title">SEKEM GUEST HOUSE</div>
+            <div class="form-subtitle">Hotel Registration Card / الفندق تسجيل بطاقة</div>
+            <div class="form-note">(To be filled by the guest upon arrival)</div>
+        </div>
+        
+        <!-- Form Fields -->
+        <div class="form-field">
+            <span class="field-label">Guest Name:</span>
+            <div class="field-line">{{doc.guest_name}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Nationality:</span>
+            <div class="field-line">{{doc.nationality or  ''}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Date of Birth:</span>
+            <div class="field-line">{{doc.date_of_birth or  ''}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Phone Number:</span>
+            <div class="field-line">{{doc.phone or  ''}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Email Address:</span>
+            <div class="field-line">{{doc.email or  ''}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Arrival Date:</span>
+            <div class="field-line">{{doc.arrival_date or  ''}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Departure Date:</span>
+            <div class="field-line">{{doc.departure_date or  ''}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Room Number:</span>
+            <div class="field-line">{{doc.room or  ''}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Number of Nights:</span>
+            <div class="field-line">{{doc.number_of_nights or  ''}}</div>
+        </div>
+        
+        <div class="form-field">
+            <span class="field-label">Number of Guests:</span>
+            <div class="field-line">
+                {% if  doc.number_of_kids %}
+                {{doc.number_of_adults or  ''}} + {{doc.number_of_kids or ''}}
+                {% else %}
+                {{doc.number_of_adults or  ''}}
+                {% endif %}
+            </div>
+        </div>
+        
+        <!-- Payment Method Section -->
+        <div class="payment-section">
+            <span class="field-label">Payment Method:</span>
+            <div class="payment-option">
+                <input type="checkbox" id="cash">
+                <label for="cash">Cash</label>
+            </div>
+            <div class="payment-option">
+                <input type="checkbox" id="credit">
+                <label for="credit">Credit Card</label>
+            </div>
+            <div class="payment-option">
+                <input type="checkbox" id="other">
+                <label for="other">Other:</label>
+                <div class="field-line" style="width: 100px; margin-left: 10px;"></div>
+            </div>
+        </div>
+        
+        <!-- Information Section -->
+        <div class="info-section">
+            <span class="field-label">I want to stay informed about SEKEM</span>
+            <div class="payment-option">
+                <label for="yes">Yes</label>
+                <input type="checkbox" id="yes" style="margin-left: 5px;">
+            </div>
+            <div class="payment-option">
+                <label for="no">No</label>
+                <input type="checkbox" id="no" style="margin-left: 5px;">
+            </div>
+        </div>
+        
+        <!-- Acknowledgment Section -->
+        <div class="acknowledgment">Guest Acknowledgment:</div>
+        
+        <div class="policy-text">
+            By signing below, I confirm that the above information is accurate. I understand and agree to the hotel policies, including:
+            <br>- SEKEM Guest House is not responsible for loss of money, jewelry, or items left outside the safe box.
+            <br>- Participation in hotel activities is at your own risk. The hotel is not liable for injuries during activities or excursions.
+        </div>
+        
+        <!-- Arabic Text Section -->
+        <div class="arabic-text">
+            بالتوقيع أدناه، أؤكد أن المعلومات أعلاه صحيحة وأوافق على سياسات الفندق، بما في ذلك:
+            <br>- لا يتحمل الفندق مسؤولية فقدان الأموال أو المجوهرات أو الأغراض الشخصية المتروكة خارج الخزنة الآمنة
+            <br>-المشاركة في الأنشطة على مسؤوليتك الخاصة. لا يتحمل الفندق مسؤولية أي حوادث أثناء الأنشطة الداخلية أو الخارجية أو الرحلات.
+        </div>
+        
+        <!-- Signature Section -->
+        <div class="signature-section">
+            <div class="signature-field">
+                <div class="signature-line"></div>
+                <div class="signature-label">Guest Signature:</div>
+            </div>
+            
+            <div class="signature-field">
+                <div class="signature-line"></div>
+                <div class="signature-label">Date:</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

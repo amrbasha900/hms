@@ -1,0 +1,222 @@
+{
+ "actions": [],
+ "creation": "2025-07-26 10:54:51.558318",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item",
+  "description",
+  "column_break_2",
+  "rate",
+  "qty",
+  "amount",
+  "section_break_6",
+  "posting_date",
+  "room",
+  "room_type",
+  "column_break_10",
+  "status",
+  "section_break_12",
+  "moved_from_confirmation_no",
+  "moved_from_bill",
+  "moved_from_room",
+  "column_break_16",
+  "moved_to_confirmation_no",
+  "moved_to_bill",
+  "move_reason",
+  "column_break_20",
+  "move_date",
+  "original_item_reference"
+ ],
+ "fields": [
+  {
+   "allow_on_submit": 1,
+   "columns": 2,
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "columns": 3,
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "columns": 1,
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Rate",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "columns": 1,
+   "default": "1",
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Qty",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "columns": 2,
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "collapsible": 1,
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break",
+   "label": "Item Details"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "room",
+   "fieldtype": "Link",
+   "label": "Room",
+   "options": "Room"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "room_type",
+   "fieldtype": "Link",
+   "label": "Room Type",
+   "options": "Room Type"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nMoved\nDeleted",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "collapsible": 1,
+   "depends_on": "eval:doc.status == 'Moved'",
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break",
+   "label": "Movement Tracking"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "moved_from_confirmation_no",
+   "fieldtype": "Link",
+   "label": "Moved From Confirmation No",
+   "options": "Room Reservation",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "moved_from_bill",
+   "fieldtype": "Link",
+   "label": "Moved From Bill",
+   "options": "Guest Bill",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "moved_from_room",
+   "fieldtype": "Link",
+   "label": "Moved From Room",
+   "options": "Room",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "moved_to_confirmation_no",
+   "fieldtype": "Link",
+   "label": "Moved To Confirmation No",
+   "options": "Room Reservation",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "moved_to_bill",
+   "fieldtype": "Link",
+   "label": "Moved To Bill",
+   "options": "Guest Bill",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "move_reason",
+   "fieldtype": "Small Text",
+   "label": "Move Reason",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "column_break_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "move_date",
+   "fieldtype": "Date",
+   "label": "Move Date",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "original_item_reference",
+   "fieldtype": "Data",
+   "label": "Original Item Reference",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-26 11:20:31.159913",
+ "modified_by": "Administrator",
+ "module": "HMS",
+ "name": "Guest Bill Items",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
